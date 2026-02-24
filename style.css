@@ -1,0 +1,83 @@
+/* Reset Dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    /* Menggunakan font standar sistem */
+}
+
+/* Mengatur Body agar konten ada di tengah */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f0f0;
+    /* Warna latar belakang abu-abu muda */
+}
+
+/* Kontainer Utama */
+.container {
+    background-color: white;
+    width: 300px;
+    padding: 20px;
+    border: 1px solid #ccc;
+    /* Garis tepi tipis */
+}
+
+/* Judul Halaman */
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Grup Form (Label & Input) */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+/* Tombol */
+.btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #8edfca;
+    /* Warna biru standar */
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn:hover {
+    background-color: #6bb9a4;
+    /* Warna biru lebih gelap saat kursor di atasnya */
+}
+
+/* Link Navigasi */
+.link {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.link a {
+    color: #8edfca;
+    text-decoration: none;
+}
+
+.link a:hover {
+    text-decoration: underline;
+}
